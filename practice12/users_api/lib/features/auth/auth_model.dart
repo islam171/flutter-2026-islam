@@ -12,10 +12,12 @@ class AuthModel extends ChangeNotifier {
 
   Future<void> login(String email, String password) async {
     await Future.delayed(const Duration(seconds: 2));
-    final token = 'tok_${email.hashCode}';
-    await storage.saveToken(token);
-    _signedIn = true;
-    notifyListeners();
+    if(email == "i_kabden@kbtu.kz" && password == "islam"){
+      final token = 'tok_${email.hashCode}';
+      await storage.saveToken(token);
+      _signedIn = true;
+      notifyListeners();
+    }
   }
 
   Future<void> logout() {

@@ -1,6 +1,6 @@
-import 'package:course_app/components/CourseTile.dart';
-import 'package:course_app/components/input.dart';
-import 'package:course_app/course.dart';
+import 'package:course_app/presentation/splash/wdigets/CourseTile.dart';
+import 'package:course_app/presentation/splash/wdigets/input.dart';
+import 'package:course_app/data/model/course.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatefulWidget {

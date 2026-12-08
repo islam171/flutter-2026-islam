@@ -12,6 +12,8 @@ class UsersResult {
   final bool fromCache;
 
   UsersResult({required this.items, required this.fromCache});
+
+  get length => null;
 }
 
 class UserRepository {

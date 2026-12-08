@@ -83,6 +83,7 @@ class _NewUserScreenState extends State<NewUserScreen> {
               validator: (v) =>
                   (v == null || v.trim().isEmpty) ? 'Name is required' : null,
             ),
+            SizedBox(height: 20,),
             TextFormField(
               controller: _username,
               decoration: const InputDecoration(labelText: 'Username'),
@@ -90,6 +91,7 @@ class _NewUserScreenState extends State<NewUserScreen> {
                   ? 'At least 3 characters'
                   : null,
             ),
+            SizedBox(height: 20,),
             TextFormField(
               controller: _email,
               keyboardType: TextInputType.emailAddress,

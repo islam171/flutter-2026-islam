@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
@@ -18,14 +17,11 @@ class _ProfilePageState extends State<ProfilePage> {
   final ImagePicker _picker = ImagePicker();
   File? _profileImage;
 
-  static const snackBar = SnackBar(content: Text('permission denied'));
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
         child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             CircleAvatar(
               radius: 45,
@@ -43,18 +39,21 @@ class _ProfilePageState extends State<ProfilePage> {
                     )
                   : null,
             ),
-
-            _profileImage != null
-                ? Image.file(_profileImage!, height: 250)
-                : const Text('No image selected.'),
-            const SizedBox(height: 20),
-            ElevatedButton(
-              onPressed: () => choosePhoto(),
-              child: const Text('Choose photo'),
-            ),
-            ElevatedButton(
-              onPressed: () => _takePhoto(),
-              child: const Text('Take a Photo'),
+            Text("Islam Kabden"),
+            SizedBox(height: 24),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              spacing: 20,
+              children: [
+                ElevatedButton(
+                  onPressed: () => choosePhoto(),
+                  child: const Text('Choose photo'),
+                ),
+                ElevatedButton(
+                  onPressed: () => _takePhoto(),
+                  child: const Text('Take a Photo'),
+                ),
+              ],
             ),
           ],
         ),
@@ -123,7 +122,25 @@ class _ProfilePageState extends State<ProfilePage> {
 
     if (!mounted) return;
 
-    setState(() {});
+    setState(() {
+      saveAvatar(image);
+    });
+  }
+
+  Future<void> choosePhoto() async {
+    final XFile? image = await _picker.pickImage(
+      source: ImageSource.gallery,
+      maxHeight: 1024,
+      imageQuality: 80,
+    );
+
+    if (image == null) return;
+
+    if (!mounted) return;
+    setState(() {
+      saveAvatar(image);
+      _profileImage = File(image.path);
+    });
   }
 
   Future<String> saveAvatar(XFile image) async {
@@ -137,18 +154,5 @@ class _ProfilePageState extends State<ProfilePage> {
     await prefs.setString('avatarPath', savedImage.path);
 
     return savedImage.path;
-  }
-
-  Future<void> choosePhoto() async {
-    final XFile? image = await _picker.pickImage(
-      source: ImageSource.gallery,
-      maxHeight: 1024,
-      imageQuality: 80,
-    );
-
-    if (image == null) return;
-
-    if (!mounted) return;
-    setState(() {});
   }
 }

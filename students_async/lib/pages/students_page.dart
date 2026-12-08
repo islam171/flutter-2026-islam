@@ -59,52 +59,52 @@ class _StudentsPageState extends State<StudentsPage> {
             : _students!.isEmpty
             ? EmptyView()
             : Column(
-                children: [
-                  ElevatedButton(onPressed: _load, child: Text("Hello")),
-                  Expanded(
-                    child: StudentList(
-                      students: _students ?? [],
-                      compact: false,
-                    ),
-                  ),
-                ],
+          children: [
+            ElevatedButton(onPressed: _load, child: Text("Hello")),
+            Expanded(
+              child: StudentList(
+                students: _students ?? [],
+                compact: false,
               ),
+            ),
+          ],
+        ),
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _saving || _students == null || _error != null
             ? null
             : () async {
-                if (_saving || _students == null) return;
-                setState(() {
-                  _saving = true;
-                });
-                try {
-                  await _api.save(_students!.length);
-                  if (!context.mounted) return;
-                  Navigator.pop(context);
-                } on StateError catch (e) {
-                  if (!context.mounted) return;
-                  ScaffoldMessenger.of(
-                    context,
-                  ).showSnackBar(SnackBar(content: Text(e.message.toString())));
-                } finally {
-                  if (context.mounted) {
-                    setState(() {
-                      _saving = false;
-                    });
-                  }
-                }
-              },
+          if (_saving || _students == null) return;
+          setState(() {
+            _saving = true;
+          });
+          try {
+            await _api.save(_students!.length);
+            if (!context.mounted) return;
+            Navigator.pop(context);
+          } on StateError catch (e) {
+            if (!context.mounted) return;
+            ScaffoldMessenger.of(
+              context,
+            ).showSnackBar(SnackBar(content: Text(e.message.toString())));
+          } finally {
+            if (context.mounted) {
+              setState(() {
+                _saving = false;
+              });
+            }
+          }
+        },
         child: !_saving
             ? Icon(Icons.save)
             : const SizedBox(
-                width: 24,
-                height: 24,
-                child: CircularProgressIndicator(
-                  strokeWidth: 2,
-                  color: Colors.white,
-                ),
-              ),
+          width: 24,
+          height: 24,
+          child: CircularProgressIndicator(
+            strokeWidth: 2,
+            color: Colors.white,
+          ),
+        ),
       ),
     );
   }

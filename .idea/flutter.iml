@@ -28,6 +28,24 @@
       <excludeFolder url="file://$MODULE_DIR$/shop/.dart_tool" />
       <excludeFolder url="file://$MODULE_DIR$/shop/.pub" />
       <excludeFolder url="file://$MODULE_DIR$/shop/build" />
+      <excludeFolder url="file://$MODULE_DIR$/course_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/course_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/course_app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/reading_list/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/reading_list/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/reading_list/build" />
+      <excludeFolder url="file://$MODULE_DIR$/signup_form/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/signup_form/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/signup_form/build" />
+      <excludeFolder url="file://$MODULE_DIR$/students_async/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/students_async/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/students_async/build" />
+      <excludeFolder url="file://$MODULE_DIR$/test_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/test_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/test_app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/users_api/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/users_api/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/users_api/build" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

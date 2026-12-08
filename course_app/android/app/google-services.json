@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293623438656",
+    "project_id": "courseapp01",
+    "storage_bucket": "courseapp01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293623438656:android:8acfb6d95e9c6cae612ea5",
+        "android_client_info": {
+          "package_name": "com.example.course_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMETyVAlQ-DS-IHW2_YWjqAuiqhpad0Tc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

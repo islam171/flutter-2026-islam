@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 
-import '../course.dart';
+import '../../../data/model/course.dart';
+
 
 class FormPage extends StatelessWidget {
   const FormPage({super.key, required this.initialItem});

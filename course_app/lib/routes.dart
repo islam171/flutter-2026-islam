@@ -1,7 +1,7 @@
-import 'package:course_app/course.dart';
-import 'package:course_app/pages/detailPage.dart';
-import 'package:course_app/pages/formPage.dart';
-import 'package:course_app/pages/mainPage.dart';
+import 'package:course_app/data/model/course.dart';
+import 'package:course_app/presentation/splash/pages/detailPage.dart';
+import 'package:course_app/presentation/splash/pages/formPage.dart';
+import 'package:course_app/presentation/splash/pages/mainPage.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 

@@ -1,4 +1,4 @@
-import 'package:course_app/course.dart';
+import 'package:course_app/data/model/course.dart';
 import 'package:flutter/material.dart';
 
 class CourseTile extends StatelessWidget {

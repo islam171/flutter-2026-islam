@@ -13,7 +13,7 @@ class StudentList extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(
+    return Center(child: SizedBox(width: compact ? 400 : 800, child: ListView.builder(
       itemCount: _students.length,
       itemBuilder: (context, index) {
         return ListTile(
@@ -23,6 +23,6 @@ class StudentList extends StatelessWidget {
 
         );
       },
-    );
+    )));
   }
 }

@@ -1,10 +1,9 @@
-import 'package:course_app/course.dart';
-import 'package:course_app/data.dart';
-import 'package:course_app/pages/my_courses.dart';
-import 'package:course_app/pages/profile_page.dart';
+import 'package:course_app/data/model/course.dart';
+import 'package:course_app/presentation/splash/pages/profile_page.dart';
 import 'package:flutter/material.dart';
 
 import 'home_page.dart';
+import 'my_courses.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
@@ -30,7 +29,7 @@ class _MainPageState extends State<MainPage> {
   void initState() {
     // TODO: implement initState
     super.initState();
-    this.courses = coursesData;
+    this.courses = [];
   }
 
   @override

@@ -54,14 +54,20 @@ class _SettingsPageState extends State<SettingsPage> {
             onChanged: (value) {
               setState(() {
                 _selectedValue = value;
-                Provider.of<SettingsModel>(context, listen: false).setCity(value as String);
+                Provider.of<SettingsModel>(
+                  context,
+                  listen: false,
+                ).setCity(value as String);
               });
             },
           ),
           Spacer(),
-          ElevatedButton(onPressed: (){
+          ElevatedButton(
+            onPressed: () {
               context.read<AuthModel>().logout();
-          }, child: Text("Sign out"))
+            },
+            child: Text("Sign out"),
+          ),
         ],
       ),
     );

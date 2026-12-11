@@ -1,4 +1,5 @@
 import 'package:course_app/core/network/api_exception.dart';
+import 'package:course_app/features/courses/data/models/category.dart';
 import 'package:course_app/features/courses/domain/repository/course_repository.dart';
 
 import '../models/course.dart';
@@ -16,8 +17,13 @@ class FakeCourseRepository implements CourseRepository {
             id: 1,
             title: "Islam",
             description: "",
-            createdAt: DateTime.now() ,
+            createdAt: DateTime.now(),
             urlImage: "",
+            category: Category.programming,
+            limit: 1,
+            favorite: false,
+            mode: false,
+            topics: [],
           ),
         ];
 
@@ -33,7 +39,7 @@ class FakeCourseRepository implements CourseRepository {
   }
 
   @override
-  Future<Course> getById() {
+  Future<Course> getById(int id) {
     // TODO: implement getById
     throw UnimplementedError();
   }

@@ -1,6 +1,5 @@
 import 'package:flutter/cupertino.dart';
-
-import '../../../data/model/course.dart';
+import '../../../features/courses/data/models/course.dart';
 
 
 class DetailPage extends StatelessWidget {

@@ -22,14 +22,76 @@ class AppTheme {
     ),
     textTheme: TextTheme(
       displayLarge: const TextStyle(
-        fontSize: 24,
-        fontWeight: FontWeight.normal,
-        color: AppColors.primary,
+        fontSize: 40,
+        fontWeight: FontWeight.w700,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
       ),
-      bodySmall: const TextStyle(
+      headlineLarge: const TextStyle(
+        fontSize: 28,
+        fontWeight: FontWeight.w600,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      headlineMedium: const TextStyle(
+        fontSize: 22,
+        fontWeight: FontWeight.w600,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      titleLarge: const TextStyle(
+        fontSize: 18,
+        fontWeight: FontWeight.w600,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      titleMedium: const TextStyle(
+        fontSize: 16,
+        fontWeight: FontWeight.w600,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      bodyLarge: const TextStyle(
         fontSize: 16,
         fontWeight: FontWeight.normal,
-        color: AppColors.primary
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      bodyMedium: const TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w400,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      labelLarge: const TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w600,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      labelMedium: const TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w500,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      labelSmall: const TextStyle(
+        fontSize: 11,
+        fontWeight: FontWeight.w500,
+        color: AppColors.dark,
+        fontFamily: 'Rubix',
+      ),
+      bodySmall: const TextStyle(
+        fontSize: 13,
+        fontWeight: FontWeight.w600,
+        color: AppColors.primary,
+        fontFamily: 'Rubix',
+        height: 18
+      ),
+      titleSmall: const TextStyle(
+        fontSize: 22,
+        color: AppColors.primary,
+        fontFamily: 'Rubix'
       )
     ),
     inputDecorationTheme: InputDecorationTheme(

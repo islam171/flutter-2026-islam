@@ -1,14 +1,31 @@
 import 'package:course_app/common/widgets/appBar/appBar.dart';
 import 'package:course_app/common/widgets/button/basic_app_button.dart';
 import 'package:course_app/core/configs/theme/app_colors.dart';
-import 'package:flutter/foundation.dart';
+import 'package:course_app/features/auth/domain/entities/user_model.dart';
+import 'package:course_app/features/home/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
-import '../../../domain/repository/auth_repository.dart';
 import '../signup/signup.dart';
 
-class SignInPage extends StatelessWidget {
+class SignInPage extends StatefulWidget {
   const SignInPage({super.key});
+
+  @override
+  State<SignInPage> createState() => _SignInPageState();
+}
+
+class _SignInPageState extends State<SignInPage> {
+  final TextEditingController _usernameController = TextEditingController();
+  final TextEditingController _passwordController = TextEditingController();
+  bool saving = false;
+
+  @override
+  void dispose() {
+    _passwordController.dispose();
+    _usernameController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -25,52 +42,42 @@ class SignInPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            _loginText(),
-            SizedBox(height: 20),
-            _emailField(context),
+            _loginField(),
             SizedBox(height: 20),
             _passwordField(context),
             SizedBox(height: 20),
-            BasicAppButton(onPress: () async {
-              final AuthRepository authRepository;
-              final user = authRepository.login(username, password);
-              if(user != null){
-
-              }
-            }, height: 60, title: "Login"),
+            BasicAppButton(
+              onPress: () async {
+                final user = await context.read<UserModel>().login(
+                  _usernameController.text,
+                  _passwordController.text,
+                );
+                if (user != null) {
+                  Navigator.of(context).pushReplacement(
+                    MaterialPageRoute(builder: (context) => HomePage()),
+                  );
+                }
+              },
+              height: 60,
+              title: "Login",
+            ),
           ],
         ),
       ),
     );
   }
 
-  Widget _loginText() {
-    return const Text(
-      "Login",
-      style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
-      textAlign: TextAlign.center,
-    );
-  }
-
-  Widget _fullNameField(BuildContext context) {
+  Widget _loginField() {
     return TextField(
-      decoration: InputDecoration(
-        hintText: 'Full Name',
-        labelText: "Full Name",
-        prefixText: "",
-      ).applyDefaults(Theme.of(context).inputDecorationTheme),
-    );
-  }
-
-  Widget _emailField(BuildContext context) {
-    return TextField(
-      decoration: InputDecoration(labelText: 'Email')
+      controller: _usernameController,
+      decoration: InputDecoration(labelText: 'Username')
           .applyDefaults(Theme.of(context).inputDecorationTheme),
     );
   }
 
   Widget _passwordField(BuildContext context) {
     return TextField(
+      controller: _passwordController,
       decoration: InputDecoration(labelText: 'Password')
           .applyDefaults(Theme.of(context).inputDecorationTheme),
     );
@@ -91,7 +98,7 @@ class SignInPage extends StatelessWidget {
               context,
               MaterialPageRoute(builder: (context) => SignupPage()),
             ),
-            child: Text("Sign Up?", style: TextStyle(color: AppColors.primary),),
+            child: Text("Sign Up?", style: TextStyle(color: AppColors.primary)),
           ),
         ],
       ),

@@ -1,0 +1,151 @@
+{
+  "uuid": "e5821390-0148-4104-872b-3e799cb42fda",
+  "lastMigration": 33,
+  "name": "Demo",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3001,
+  "hostname": "",
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "1dba0eb3-a5cf-4f02-9ac4-f8d218955c92",
+      "type": "crud",
+      "documentation": "",
+      "method": "",
+      "endpoint": "users+",
+      "responses": [
+        {
+          "uuid": "91a2ff9f-b637-4bd1-846f-495e8757f1ec",
+          "body": "{}",
+          "latency": 500,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "DATABUCKET",
+          "filePath": "",
+          "databucketID": "xwyf",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    },
+    {
+      "uuid": "392c92d7-0c72-4f86-8b7e-fed2588b923f",
+      "type": "crud",
+      "documentation": "",
+      "method": "",
+      "endpoint": "course",
+      "responses": [
+        {
+          "uuid": "f8873b18-86e9-428e-8698-24bc05b7ae79",
+          "body": "{}",
+          "latency": 500,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "DATABUCKET",
+          "filePath": "",
+          "databucketID": "h74u",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "1dba0eb3-a5cf-4f02-9ac4-f8d218955c92"
+    },
+    {
+      "type": "route",
+      "uuid": "392c92d7-0c72-4f86-8b7e-fed2588b923f"
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With"
+    }
+  ],
+  "proxyReqHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "proxyResHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "data": [
+    {
+      "uuid": "4ed2fe0d-52c9-49f8-8c92-e38711f43672",
+      "id": "xwyf",
+      "name": "Users",
+      "documentation": "",
+      "value": "[\n  {\n    \"id\": 1,\n    \"username\": \"Julie\",\n    \"email\": \"Brent14@gmail.com\",\n    \"password\": \"ikJL6NUL1yEQRdm\",\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/41.jpg\",\n  },\n  {\n    \"id\": 2,\n    \"username\": \"Lisandro\",\n    \"email\": \"Dillan_Walter@hotmail.com\",\n    \"password\": \"m9pr6RY1Lc3CDOZ\",\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/22665860\",\n  },\n  {\n    \"username\": \"Islam\",\n    \"password\": \"Islam\",\n    \"email\": \"email 1\",\n    \"tg\": \"tg 1\",\n    \"imageUrl\": \"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMFB65vZhN9N7A3AZVI3JoYjPHwJHhePBtuQnxE_LXLmgXqV0NpG3e8ig&s=10\",\n    \"id\": 3\n  },\n  {\n    \"username\": \"username 2\",\n    \"password\": \"password 2\",\n    \"email\": \"email 2\",\n    \"tg\": \"tg 2\",\n    \"imageUrl\": \"https://picsum.photos/seed/Z4chNpC4m/3359/2509\",\n    \"id\": 4\n  },\n  {\n    \"username\": \"username 3\",\n    \"password\": \"password 3\",\n    \"email\": \"email 3\",\n    \"tg\": \"tg 3\",\n    \"imageUrl\": \"https://loremflickr.com/1483/1844?lock=5225126436565304\",\n    \"id\": 5\n  },\n  {\n    \"username\": \"username 4\",\n    \"password\": \"password 4\",\n    \"email\": \"email 4\",\n    \"tg\": \"tg 4\",\n    \"imageUrl\": \"https://picsum.photos/seed/HaMgcWIj/3928/2268\",\n    \"id\": 6\n  },\n  {\n    \"username\": \"username 5\",\n    \"password\": \"password 5\",\n    \"email\": \"email 5\",\n    \"tg\": \"tg 5\",\n    \"imageUrl\": \"https://picsum.photos/seed/UmNtdSQ7R/1438/2660\",\n    \"id\": 7\n  },\n  {\n    \"username\": \"username 6\",\n    \"password\": \"password 6\",\n    \"email\": \"email 6\",\n    \"tg\": \"tg 6\",\n    \"imageUrl\": \"https://loremflickr.com/142/3946?lock=1936911522627583\",\n    \"id\": 8\n  },\n  {\n    \"username\": \"username 7\",\n    \"password\": \"password 7\",\n    \"email\": \"email 7\",\n    \"tg\": \"tg 7\",\n    \"imageUrl\": \"https://picsum.photos/seed/ozRBVMbt/820/3467\",\n    \"id\": 9\n  },\n  {\n    \"username\": \"username 8\",\n    \"password\": \"password 8\",\n    \"email\": \"email 8\",\n    \"tg\": \"tg 8\",\n    \"imageUrl\": \"https://picsum.photos/seed/D4DYx/598/177\",\n    \"id\": 10\n  },\n  {\n    \"username\": \"username 9\",\n    \"password\": \"password 9\",\n    \"email\": \"email 9\",\n    \"tg\": \"tg 9\",\n    \"imageUrl\": \"https://loremflickr.com/2574/166?lock=8709031710266018\",\n    \"id\": 11\n  },\n  {\n    \"username\": \"username 10\",\n    \"password\": \"password 10\",\n    \"email\": \"email 10\",\n    \"tg\": \"tg 10\",\n    \"imageUrl\": \"https://picsum.photos/seed/j18cLSmINn/2832/371\",\n    \"id\": 12\n  },\n  {\n    \"username\": \"username 11\",\n    \"password\": \"password 11\",\n    \"email\": \"email 11\",\n    \"tg\": \"tg 11\",\n    \"imageUrl\": \"https://picsum.photos/seed/aWz07/2128/1524\",\n    \"id\": 13\n  },\n  {\n    \"username\": \"username 12\",\n    \"password\": \"password 12\",\n    \"email\": \"email 12\",\n    \"tg\": \"tg 12\",\n    \"imageUrl\": \"https://loremflickr.com/2496/1274?lock=649892603907337\",\n    \"id\": 14\n  },\n  {\n    \"username\": \"username 13\",\n    \"password\": \"password 13\",\n    \"email\": \"email 13\",\n    \"tg\": \"tg 13\",\n    \"imageUrl\": \"https://loremflickr.com/3513/871?lock=6306459380325957\",\n    \"id\": 15\n  }\n  {{#unless @last}},{{/unless}}\n]"
+    },
+    {
+      "uuid": "f460a19b-2358-4f21-8e3f-734687c1d2c4",
+      "id": "h74u",
+      "name": "Courses",
+      "documentation": "",
+      "value": "[\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"Calculus 1\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/29408756\",\r\n    \"description\": \"Fall 2024-2025 | Grade: C+ | GPA: 2.33 | Score: 73.80\",\r\n    \"category\": \"Mathematics\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 1\r\n  },\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"Foreign Language (English A1)\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/64.jpg\",\r\n    \"description\": \"Fall 2024-2025 | Grade: A | GPA: 4.00 | Score: 96.00\",\r\n    \"category\": \"Languages\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 2\r\n  },\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"History of Kazakhstan\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/95.jpg\",\r\n    \"description\": \"Fall 2024-2025 | Grade: B | GPA: 3.00 | Score: 82.00\",\r\n    \"category\": \"Humanities\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 3\r\n  },\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"Information and Communication Technologies\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/40549153\",\r\n    \"description\": \"Fall 2024-2025 | Grade: B+ | GPA: 3.33 | Score: 87.40\",\r\n    \"category\": \"IT\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 4\r\n  },\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"Linear Algebra for Engineers\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/65040823\",\r\n    \"description\": \"Fall 2024-2025 | Grade: B- | GPA: 2.67 | Score: 78.00\",\r\n    \"category\": \"Mathematics\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 5\r\n  },\r\n  {\r\n    \"createdAt\": \"2024-12-10T00:00:00.000Z\",\r\n    \"title\": \"Programming Principles I\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/98819964\",\r\n    \"description\": \"Fall 2024-2025 | Grade: A | GPA: 4.00 | Score: 100.00\",\r\n    \"category\": \"Programming\",\r\n    \"limit\": 6,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 6\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-05-20T00:00:00.000Z\",\r\n    \"title\": \"Calculus 2\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/89.jpg\",\r\n    \"description\": \"Spring 2024-2025 | Grade: B+ | GPA: 3.33 | Score: 85.40\",\r\n    \"category\": \"Mathematics\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 7\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-05-20T00:00:00.000Z\",\r\n    \"title\": \"Discrete Structures\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/20984521\",\r\n    \"description\": \"Spring 2024-2025 | Grade: B+ | GPA: 3.33 | Score: 86.80\",\r\n    \"category\": \"Computer Science\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 8\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-05-20T00:00:00.000Z\",\r\n    \"title\": \"Foreign Language (English A1)\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/28111311\",\r\n    \"description\": \"Spring 2024-2025 | Grade: A | GPA: 4.00 | Score: 97.50\",\r\n    \"category\": \"Languages\",\r\n    \"limit\": 5,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 9\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-05-20T00:00:00.000Z\",\r\n    \"title\": \"Module of Socio-Political Knowledge\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/55827938\",\r\n    \"description\": \"Spring 2024-2025 | Grade: B | GPA: 3.00 | Score: 84.30\",\r\n    \"category\": \"Humanities\",\r\n    \"limit\": 8,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 10\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-05-20T00:00:00.000Z\",\r\n    \"title\": \"Programming Principles II\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/73456467\",\r\n    \"description\": \"Spring 2024-2025 | Grade: A- | GPA: 3.67 | Score: 91.00\",\r\n    \"category\": \"Programming\",\r\n    \"limit\": 6,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 11\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Algorithms and Data Structures\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/12.jpg\",\r\n    \"description\": \"Fall 2025-2026 | Grade: A- | GPA: 3.67 | Score: 90.00\",\r\n    \"category\": \"Computer Science\",\r\n    \"limit\": 5,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 12\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Computer Architecture\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/70477644\",\r\n    \"description\": \"Fall 2025-2026 | Grade: B | GPA: 3.00 | Score: 80.82\",\r\n    \"category\": \"Computer Science\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 13\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Databases\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/82000633\",\r\n    \"description\": \"Fall 2025-2026 | Grade: A- | GPA: 3.67 | Score: 89.50\",\r\n    \"category\": \"Databases\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 14\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Physical Education\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/98.jpg\",\r\n    \"description\": \"Fall 2025-2026 | Grade: A | GPA: 4.00 | Score: 100.00\",\r\n    \"category\": \"Sports\",\r\n    \"limit\": 4,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 15\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Russian Language\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/29684610\",\r\n    \"description\": \"Fall 2025-2026 | Grade: B | GPA: 3.00 | Score: 80.00\",\r\n    \"category\": \"Languages\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": 16\r\n  },\r\n  {\r\n    \"createdAt\": \"2025-12-20T00:00:00.000Z\",\r\n    \"title\": \"Statistics\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/41.jpg\",\r\n    \"description\": \"Fall 2025-2026 | Grade: A | GPA: 4.00 | Score: 95.00\",\r\n    \"category\": \"Mathematics\",\r\n    \"limit\": 5,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"17\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"IT Infrastructure and Computer Networks\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/83.jpg\",\r\n    \"description\": \"Spring 2025-2026 | Grade: B- | GPA: 2.67 | Score: 75.98\",\r\n    \"category\": \"IT\",\r\n    \"limit\": 6,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"18\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"Analysis of Databases\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/33.jpg\",\r\n    \"description\": \"Spring 2025-2026 | Grade: B | GPA: 3.00 | Score: 80.00\",\r\n    \"category\": \"Databases\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"19\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"Object-Oriented Programming and Design\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/2.jpg\",\r\n    \"description\": \"Spring 2025-2026 | Grade: A | GPA: 4.00 | Score: 98.85\",\r\n    \"category\": \"Programming\",\r\n    \"limit\": 5,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"20\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"Physical Education\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/38327105\",\r\n    \"description\": \"Spring 2025-2026 | Grade: A | GPA: 4.00 | Score: 95.00\",\r\n    \"category\": \"Sports\",\r\n    \"limit\": 4,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"21\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"Professional Kazakh Language (C2)\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/23.jpg\",\r\n    \"description\": \"Spring 2025-2026 | Grade: A- | GPA: 3.67 | Score: 91.50\",\r\n    \"category\": \"Languages\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"22\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-05-20T00:00:00.000Z\",\r\n    \"title\": \"Web Development\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/81667515\",\r\n    \"description\": \"Spring 2025-2026 | Grade: B+ | GPA: 3.33 | Score: 86.30\",\r\n    \"category\": \"Programming\",\r\n    \"limit\": 6,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"23\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Abay Studies\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/59.jpg\",\r\n    \"description\": \"Fall 2026-2027 | Score: 27.00 | Grade pending\",\r\n    \"category\": \"Humanities\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"24\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Basics of Information Systems\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/49135349\",\r\n    \"description\": \"Fall 2026-2027 | Score: 29.00 | Grade pending\",\r\n    \"category\": \"IT\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"25\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Cyber Security Fundamentals\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/90.jpg\",\r\n    \"description\": \"Fall 2026-2027 | Score: 24.00 | Grade pending\",\r\n    \"category\": \"Cybersecurity\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"26\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Fundamentals of Business for Information Systems\",\r\n    \"imageUrl\": \"https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/92.jpg\",\r\n    \"description\": \"Fall 2026-2027 | Score: 24.00 | Grade pending\",\r\n    \"category\": \"Business\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"27\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Mobile Application Development with Flutter\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/99148954\",\r\n    \"description\": \"Fall 2026-2027 | Score: 26.50 | Grade pending\",\r\n    \"category\": \"Mobile Development\",\r\n    \"limit\": 5,\r\n    \"favorite\": true,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"28\"\r\n  },\r\n  {\r\n    \"createdAt\": \"2026-12-10T00:00:00.000Z\",\r\n    \"title\": \"Software Engineering\",\r\n    \"imageUrl\": \"https://avatars.githubusercontent.com/u/8913559\",\r\n    \"description\": \"Fall 2026-2027 | Score: 26.20 | Grade pending\",\r\n    \"category\": \"Software Engineering\",\r\n    \"limit\": 5,\r\n    \"favorite\": false,\r\n    \"mode\": false,\r\n    \"topics\": [],\r\n    \"id\": \"29\"\r\n  }\r\n]tar'}}\",\r\n    }\r\n  {{/repeat}}\r\n]"
+    },
+    {
+      "uuid": "caa297bc-0922-49c0-8dc0-eca494226c37",
+      "id": "zjvv",
+      "name": "Enrolment",
+      "documentation": "",
+      "value": "[\n  {\n    \"user_id\": 1,\n    \"course_id\": 2\n  }\n  \n]"
+    }
+  ],
+  "callbacks": []
+}

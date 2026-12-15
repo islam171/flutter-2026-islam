@@ -12,7 +12,7 @@ class ApiClient {
   ApiClient(this._client, {required this.host, required this.storage});
 
   factory ApiClient.live({
-    String host = '63089f0046372013f5822251.mockapi.io',
+    String host = 'api.restcountries.com',
   }) => ApiClient(http.Client(), host: host, storage: FlutterSecureStorage());
 
   final http.Client _client;
@@ -26,30 +26,25 @@ class ApiClient {
   };
 
   Future<dynamic> get(String path, {Map<String, String>? query}) async {
-    try {
       final res = await _client.get(
         Uri.https(host, path, query),
         headers: await _headers,
       );
-
       develop.log(
-        "method: get, path: , status ${res.statusCode}",
+        "method: get, path: ${host+path}, status ${res.statusCode}",
         name: 'api',
         time: DateTime.now(),
       );
-
+      _check(res);
       if (res.statusCode != 200) {
-        throw HttpException('Get  -> ${res.statusCode}');
+        throw HttpException('Get  -> ${res.statusCode}}');
       }
       return res;
-    }on NoConnectionException {
-      print("No connection exception");
-    } on SocketException{
-      print("socket");
-    }
+
   }
 
-  Future<http.Response> post(Uri uri, {required String body}) async {
+  Future<http.Response> post(String path, {required String body}) async {
+    Uri uri = Uri.https(host, path);
     final res = await _send(
       () async => await _client.post(uri, body: body, headers: await _headers),
     );
@@ -75,6 +70,7 @@ class ApiClient {
     if (r.statusCode == 401) throw UnauthorizedException();
     if (r.statusCode == 404) throw NotFoundException();
     if (r.statusCode >= 500) throw ServerException(r.statusCode);
+    if(r.statusCode != 200)throw HttpException("${r.statusCode}");
   }
 
   dynamic decode(http.Response r) {

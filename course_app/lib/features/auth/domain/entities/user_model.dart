@@ -1,5 +1,6 @@
 import 'package:course_app/core/network/api_exception.dart';
 import 'package:course_app/features/auth/data/models/user.dart';
+import 'package:course_app/features/auth/domain/repository/auth_repository.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
@@ -9,7 +10,7 @@ class UserModel extends ChangeNotifier {
   UserModel(this._repo, {required this._storage});
 
   final FlutterSecureStorage _storage;
-  final AuthRepositoryImpl _repo;
+  final AuthRepository _repo;
   User? user;
   bool loading = false;
   ApiException? error;
@@ -22,8 +23,6 @@ class UserModel extends ChangeNotifier {
       user = await _repo.login(username, password);
 
       if(user != null){
-        final token = 'flutter_token_2026';
-        await _storage.write(key: 'token', value: token);
         return user;
       }
     } on ApiException catch (e) {

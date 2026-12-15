@@ -28,7 +28,6 @@ class AuthRepositoryImpl extends AuthRepository {
 
     for (var user in users) {
       if (user.username == username && user.password == password) {
-
         return user;
       }
     }

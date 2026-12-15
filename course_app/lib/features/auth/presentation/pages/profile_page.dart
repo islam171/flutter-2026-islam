@@ -24,13 +24,11 @@ class ProfilePage extends StatelessWidget {
 
   Widget _cartPerson(BuildContext context) {
     final user = context.watch<UserModel>().user;
-    print(user?.imageUrl);
 
     return Container(
       alignment: Alignment.center,
       padding: EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: AppColors.white,
         borderRadius: BorderRadius.circular(16),
       ),
       child: Column(
@@ -65,7 +63,6 @@ class ProfilePage extends StatelessWidget {
         padding: EdgeInsets.all(16),
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(20),
-          color: AppColors.white,
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,

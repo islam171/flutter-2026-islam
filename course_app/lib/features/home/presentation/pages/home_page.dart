@@ -1,7 +1,7 @@
 import 'package:course_app/core/configs/assets/app_image.dart';
 import 'package:course_app/features/auth/presentation/pages/profile_page.dart';
-import 'package:course_app/features/courses/presentation/pages/catalog.dart';
-import 'package:course_app/features/courses/presentation/pages/my_courses.dart';
+import 'package:course_app/features/countries/presentation/pages/catalog.dart';
+import 'package:course_app/features/countries/presentation/pages/my_favorite.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatefulWidget {
@@ -13,7 +13,7 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   int tab = 0;
-  static const _pages = [MyCourses(), Catalog(), ProfilePage()];
+  static const _pages = [MyFavorites(), CatalogPage(), ProfilePage()];
 
   @override
   Widget build(BuildContext context) {
